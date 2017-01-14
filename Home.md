@@ -9,8 +9,8 @@ The following information on this wiki will assist you in getting familiar with 
 Please visit our website at https://aerifydigital.com/ for product information and news.
 
 ### Navigation
-* [General Usage](https://github.com/AerifyDigital-LLC/AerPID-Control/)
-* Controller Setup
+* [General Usage](https://github.com/AerifyDigital-LLC/AerPID-Control/wiki/General-Usage)
+* [Controller Setup](https://github.com/AerifyDigital-LLC/AerPID-Control/wiki/Setup)
 * Web Interface
 * Run Scheduling
 * Battery Backup
